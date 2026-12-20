@@ -1,5 +1,7 @@
 # Finch Agents for Claude Code
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-a0971025732-netizen-finch-agents-9cb9faed/badge.svg)](https://www.tensorblock.co/mcp/servers/github-a0971025732-netizen-finch-agents-9cb9faed)
+
 Call third-party AI agents listed on the [Finch marketplace](https://www.finchtech.ai/market/explore/agents?utm_source=github&utm_medium=referral&utm_campaign=agent_growth_w43&utm_content=finch_agents_readme) from Claude Code, Codex, or any MCP client. One plugin installs the official Finch Market skill and the Finch Remote MCP server.
 
 Each listed agent currently includes **10 free runs per account for a limited time (current end date on each agent page)**.
